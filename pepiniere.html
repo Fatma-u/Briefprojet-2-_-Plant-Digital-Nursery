@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notre pépinière – Plant Digital Nursery</title>
+    <link rel="stylesheet" href="css/pepiniere.css">
+    <link rel="stylesheet" href="css/pages.css">
+    
+</head>
+<body>
+    <header class="entete">
+        <nav class="menu" aria-label="Menu principal">
+            <a class="menu-lien" href="pages.html">Accueil</a>
+
+            <details class="menu-deroulant">
+                <summary class="menu-lien">Étape</summary>
+                <ul class="menu-liste">
+                    <li><a href="pages.html#etape-1" data-etape="1">Étape 01</a></li>
+                    <li><a href="pages.html#etape-2" data-etape="2">Étape 02</a></li>
+                    <li><a href="pages.html#etape-3" data-etape="3">Étape 03</a></li>
+                    <li><a href="pages.html#etape-4" data-etape="4">Étape 04</a></li>
+                    <li><a href="pages.html#etape-5" data-etape="5">Étape 05</a></li>
+                    <li><a href="pages.html#etape-6" data-etape="6">Étape 06</a></li>
+                </ul>
+            </details>
+
+            <a class="menu-lien" href="pepiniere.html" aria-current="page">Notre pépinière</a>
+        </nav>
+    </header>
+
+    <main class="contenu-pepiniere">
+
+        <!-- ===== COLONNE GAUCHE ===== -->
+        <section class="pepiniere" aria-labelledby="titre-page">
+            <h1 class="titre-page" id="titre-page">Bienvenue à la pépinière de la DFS</h1>
+            <p class="introduction">Découvrez les étapes de la culture de l'aubergine en vidéo, avec les capteurs et les données récoltées à chaque étape.</p>
+
+           
+            <div class="lecteur">
+                <button class="fleche-precedente" id="bouton-precedent" type="button">&#10094;</button>
+
+                <figure class="video">
+                    <video id="lecteur-video" controls poster="assets/video-poster.jpg" aria-label="Étape 1 : Préparer">
+                        <source src="video/etape-1.mp4" type="video/mp4">
+                    </video>
+                    <figcaption class="video-source" id="source-video">Source : Parcelle (P4) de la DFS</figcaption>
+                </figure>
+
+                <button class="fleche-suivante" id="bouton-suivant" type="button" aria-label="Étape suivante">&#10095;</button>
+            </div>
+
+            <!-- Choix de l'étape : le JS changera la vidéo et les données -->
+            <nav class="etapes" aria-label="Choix de l'étape">
+                <ol class="etapes-liste">
+                    <li><button class="etape-bouton etape-active" type="button" data-etape="1" aria-current="step"><span class="etape-rond">1</span><span class="etape-nom">Préparer</span></button></li>
+                    <li><button class="etape-bouton" type="button" data-etape="2"><span class="etape-rond">2</span><span class="etape-nom">Semer</span></button></li>
+                    <li><button class="etape-bouton" type="button" data-etape="3"><span class="etape-rond">3</span><span class="etape-nom">Germer</span></button></li>
+                    <li><button class="etape-bouton" type="button" data-etape="4"><span class="etape-rond">4</span><span class="etape-nom">Accompagner</span></button></li>
+                    <li><button class="etape-bouton" type="button" data-etape="5"><span class="etape-rond">5</span><span class="etape-nom">Endurcir</span></button></li>
+                    <li><button class="etape-bouton" type="button" data-etape="6"><span class="etape-rond">6</span><span class="etape-nom">Repiquer</span></button></li>
+                </ol>
+            </nav>
+
+            <!-- Équipe qui a réalisé l'étape -->
+            <section class="equipe" aria-label="Équipe de l'étape">
+                <dl class="equipe-liste">
+                    <div class="equipe-ligne">
+                        <dt>Observateur :</dt>
+                        <dd id="observateur"></dd>
+                    </div>
+                    <div class="equipe-ligne">
+                        <dt>Secrétaire :</dt>
+                        <dd id="secretaire"></dd>
+                    </div>
+                </dl>
+            </section>
+        </section>
+
+        <!-- ===== COLONNE DROITE : données et capteurs ===== -->
+        <aside class="informations" aria-label="Données et capteurs de l'étape" aria-live="polite">
+            <section class="donnees" aria-labelledby="titre-donnees">
+                <h2 class="donnees-titre" id="titre-donnees">Données prélevées</h2>
+                <ul class="donnees-liste" id="liste-donnees">
+                    <li>Taux de levée</li>
+                    <li>Hauteur</li>
+                    <li>Nombre de feuilles</li>
+                    <li>Longueur de la racine principale</li>
+                    <li>Diamètre au collet</li>
+                    <li>Biomasse fraîche et sèche <small>(une fois par semaine)</small></li>
+                </ul>
+            </section>
+
+            <section class="capteurs" aria-labelledby="titre-capteurs">
+                <h2 class="capteurs-titre" id="titre-capteurs">Capteurs utilisés</h2>
+                <ul class="capteurs-liste" id="liste-capteurs">
+                    <li>NomCapteur1</li>
+                    <li>NomCapteur2</li>
+                </ul>
+            </section>
+        </aside>
+
+    </main>
+
+    <!-- ===== PIED DE PAGE ===== -->
+    <footer class="pied-de-page">
+        <p>&copy; 2026 Plant Digital Nursery · Digital Farming School</p>
+    </footer>
+
+</body>
+</html>

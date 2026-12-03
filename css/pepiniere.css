@@ -1,0 +1,45 @@
+.titre-page{
+    margin: 40px;
+    font-size: 2.75rem;
+    color:#370028;
+    margin-left: 12px;
+    margin-top: 80px;
+    margin-bottom: 20px;
+}
+.introduction{
+    font-size:1.3rem;
+    margin-left: 20px;
+
+}
+.fleche-precedente,.fleche-suivante{
+    width: 5%;
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+video{
+    width: 100vh;
+}
+.video-source{
+    font-size: 1.2rem;
+    margin-left:16%;
+}
+.etapes-liste{
+    display: flex;
+    flex-direction: row;
+    margin:10px;
+    
+}
+.etapes-liste li{
+    margin:20px;
+
+}
+.etape-rond{
+    margin-left: 6px;
+    display: grid;
+    grid: 30px;
+    font-size:1.2rem ;
+
+}
+.etape-nom{
+    font-size: 1.2rem;
+}
