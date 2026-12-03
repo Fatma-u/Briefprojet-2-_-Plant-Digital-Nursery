@@ -1,28 +1,60 @@
-.titre-page{
-    margin: 40px;
-    font-size: 2.75rem;
-    color:#370028;
-    margin-left: 12px;
-    margin-top: 80px;
-    margin-bottom: 20px;
-}
-.introduction{
-    font-size:1.3rem;
-    margin-left: 20px;
+.contenu-pepiniere{
+    display: grid;
+    grid-template-columns: 1.6fr 1fr;
+   grid: 40px;
+   padding: 40px;
+   padding-top: 100px;
 
 }
+
+
+.titre-page{
+    display: inline-block;
+    margin: 40px;
+    font-size: 2.75rem;
+    font-weight: 400;
+    color:#370028;
+    margin-left: 12px;
+    margin-top: 5px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid black;
+}
+.introduction{
+    margin-left: 12px;
+
+}
+.lecteur{
+    display: flex;
+    align-items: center;
+    gap:10px;
+}
+.fleche{
+    background:none;
+    border: 9px;
+    font-size: 40px;
+    cursor: pointer;
+
+}
+
 .fleche-precedente,.fleche-suivante{
     width: 5%;
     margin-top: 20px;
     margin-bottom: 30px;
 }
 video{
-    width: 100vh;
+    flex:1;
+    text-align: center;
+}
+.video video{
+    width: 100%;
+    background-color: white;
+    border: 1px solid #370028;
+    border-radius: 20px;
 }
 .video-source{
-    font-size: 1.2rem;
-    margin-left:16%;
+    margin-top: 10px;
 }
+
 .etapes-liste{
     display: flex;
     flex-direction: row;
