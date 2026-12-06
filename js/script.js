@@ -3,3 +3,5 @@ document.querySelectorAll(".lien-suite").forEach((lien) => {
         document.querySelector(lien.getAttribute("href")).hidden = false;
     });
 });
+
+
