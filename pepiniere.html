@@ -34,31 +34,23 @@
         <!-- ===== COLONNE GAUCHE ===== -->
         <section class="pepiniere" aria-labelledby="titre-page">
             <h1 class="titre-page" id="titre-page">Bienvenue à la pépinière de la DFS</h1>
-            <p class="introduction">Découvrez les étapes de la culture de l'aubergine en vidéo, avec les capteurs et les données récoltées à chaque étape.</p>
+            <p class="introduction">Découvrez les étapes de la culture de l'aubergine en vidéo, avec les capteurs et les données récoltées à chaque étape.</p><br>
 
            
             <div class="lecteur">
                 <button class="fleche-precedente" id="bouton-precedent" type="button">&#10094;</button>
 
-                <figure class="video">
-                    <iframe id="lecteur-video" 
-  title="Vidéo de préparation de pépinière" 
-  src="https://youtube-nocookie.com" 
-  referrerpolicy="strict-origin-when-cross-origin"
-  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
-  allowfullscreen>
-</iframe>
-
+               <iframe width="560" height="315" src="https://www.youtube.com/embed/_OpMlMnBQzo?si=dfR7JmmCCo4fwQSi" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <figure class="source">
                     <figcaption class="video-source" id="source-video">Source : Parcelle (P4) de la DFS</figcaption>
                 </figure>
-
                 <button class="fleche-suivante" id="bouton-suivant" type="button" aria-label="Étape suivante">&#10095;</button>
             </div>
 
             <!-- Choix de l'étape : le JS changera la vidéo et les données -->
             <nav class="etapes" aria-label="Choix de l'étape">
                 <ol class="etapes-liste">
-                    <li><button class="etape-bouton etape-active" type="button" data-etape="1" aria-current="step"><span class="etape-rond">1</span><span class="etape-nom">Préparer</span></button></li>
+                    <li><button class="etape-bouton-active" type="button" data-etape="1"><span class="etape-rond">1</span><span class="etape-nom">Préparer</span></button></li>
                     <li><button class="etape-bouton" type="button" data-etape="2"><span class="etape-rond">2</span><span class="etape-nom">Semer</span></button></li>
                     <li><button class="etape-bouton" type="button" data-etape="3"><span class="etape-rond">3</span><span class="etape-nom">Germer</span></button></li>
                     <li><button class="etape-bouton" type="button" data-etape="4"><span class="etape-rond">4</span><span class="etape-nom">Accompagner</span></button></li>
@@ -87,20 +79,19 @@
             <section class="donnees" aria-labelledby="titre-donnees">
                 <h2 class="donnees-titre" id="titre-donnees">Données prélevées</h2>
                 <ul class="donnees-liste" id="liste-donnees">
-                    <li>Taux de levée</li>
-                    <li>Hauteur</li>
-                    <li>Nombre de feuilles</li>
-                    <li>Longueur de la racine principale</li>
-                    <li>Diamètre au collet</li>
-                    <li>Biomasse fraîche et sèche <small>(une fois par semaine)</small></li>
+                    <li>Taux de levée:</li>
+                    <li>Hauteur:</li>
+                    <li>Nombre de feuilles:</li>
+                    <li>Longueur de la racine principale:</li>
+                    <li>Diamètre au collet:</li>
+                    <li>Biomasse fraîche et sèche <small>(une fois par semaine):</small></li>
                 </ul>
             </section>
-
             <section class="capteurs" aria-labelledby="titre-capteurs">
                 <h2 class="capteurs-titre" id="titre-capteurs">Capteurs utilisés</h2>
                 <ul class="capteurs-liste" id="liste-capteurs">
-                    <li>NomCapteur1</li>
-                    <li>NomCapteur2</li>
+                    <li>NomCapteur1(Utilisation)</li>
+                    <li>NomCapteur2(Utilisation)</li>
                 </ul>
             </section>
         </aside>

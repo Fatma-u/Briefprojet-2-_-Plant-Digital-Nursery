@@ -1,28 +1,23 @@
 .contenu-pepiniere{
     display: grid;
     grid-template-columns: 1.6fr 1fr;
-   grid: 40px;
-   padding: 40px;
-   padding-top: 100px;
-
+    gap: 40px;
+    padding: 100px 40px 40px;
 }
-
 
 .titre-page{
     display: inline-block;
-    margin: 40px;
-    font-size: 2.75rem;
+    margin: 5px 40px 20px 12px;
+    font-size: clamp(1.8rem, 6vw, 2.75rem);
     font-weight: 400;
     color:#370028;
-    margin-left: 12px;
-    margin-top: 5px;
-    margin-bottom: 20px;
     border-bottom: 1px solid black;
 }
 .introduction{
     margin-left: 12px;
-
 }
+
+/* ---------- LECTEUR VIDÉO ---------- */
 .lecteur{
     display: flex;
     align-items: center;
@@ -30,12 +25,10 @@
 }
 .fleche{
     background:none;
-    border: 9px;
-    font-size: 40px;
+    border: none;
+    font-size: clamp(1.8rem, 6vw, 2.5rem);
     cursor: pointer;
-
 }
-
 .fleche-precedente,.fleche-suivante{
     width: 5%;
     margin-top: 20px;
@@ -43,7 +36,6 @@
 }
 video{
     flex:1;
-    text-align: center;
 }
 .video video{
     width: 100%;
@@ -52,26 +44,108 @@ video{
     border-radius: 20px;
 }
 .video-source{
-    margin-top: 10px;
+    display:inline-block;
+    margin:10px;
 }
 
+/* ---------- LISTE DES ÉTAPES ---------- */
 .etapes-liste{
     display: flex;
-    flex-direction: row;
-    margin:10px;
-    
+    flex-wrap: wrap;
+    margin:20px;
 }
 .etapes-liste li{
     margin:20px;
-
+}
+.etape-rond,.etape-nom{
+    font-size: clamp(1rem, 2.2vw, 1.2rem);
 }
 .etape-rond{
     margin-left: 6px;
     display: grid;
     grid: 30px;
-    font-size:1.2rem ;
-
 }
-.etape-nom{
-    font-size: 1.2rem;
+.etapes-liste button{
+    padding: 10px;
+    border-radius: 35%;
+    border:none;
+}
+.etape-bouton-active{
+    background-color: #28932C;
+    color:white;
+}
+
+/* ---------- ÉQUIPE ---------- */
+.equipe{
+    margin: 20px;
+    font-size: clamp(1rem, 2.4vw, 1.3rem);
+    background-color: white;
+}
+.equipe-ligne{
+    padding: 20px;
+    margin-top:10px;
+    border-left: 5px solid #28932C;
+}
+
+/* ---------- INFORMATIONS ---------- */
+.informations{
+    font-size: clamp(1rem, 2.2vw, 1.2rem);
+    margin:20px;
+    padding:20px;
+    background-color: white;
+    border-top:5px solid #370028;
+    height: 60%;
+}
+.donnees-titre,.capteurs-titre{
+    margin-bottom: 20px;
+}
+.capteurs-titre{
+    margin-top:30px;
+    border-top: 1px solid #28932C;
+}
+.donnees-liste li,.capteurs-liste li{
+    margin:15px;
+}
+
+/* ==================== RESPONSIVE ==================== */
+
+@media (max-width:760px) {
+    .contenu-pepiniere{
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 20px;
+    }
+    .lecteur{
+        flex-wrap: wrap;
+        justify-content: space-around;
+    }
+    video{
+        flex: 1 1 100%;
+        order: 1;
+    }
+    .video-source{
+        flex-basis: 100%;
+        order: 2;
+        text-align: center;
+    }
+    .fleche-precedente,.fleche-suivante{
+        width: auto;
+        margin-top: 0;
+        order: 3;
+    }
+    .etapes-liste{
+        margin: 10px 0;
+    }
+    .etapes-liste li{
+        margin: 8px;
+    }
+    .equipe,
+    .informations{
+        margin: 10px 0;
+    }
+    .informations{
+        height: auto;
+    }
+    
+
 }
